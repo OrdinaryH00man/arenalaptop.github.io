@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arena Laptop Padang</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <nav class="main-nav">
+        <div class="wrapper">
+            <div class="logo"><a href=''>Arena Laptop</a></div>
+            <div class="main-menu">
+                <ul>
+                    <li><a href='#Home'>Home</a></li>
+                    <li><a href='#About'>About Us</a></li>
+                    <li><a href='#Produk'>Produk</a></li>
+                    <li><a href='#Testimonial'>Testimonial</a></li>
+                    <li><a href='#Contact'>Contact</a></li>
+                    <!-- CTA -->
+                    <li><button id="login-btn" class="tmbl-login">Login</button></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Login</h2>
+            <form>
+                <input type="text" placeholder="Username" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit">Login</button>
+                <button type="submit">Daftar</button>
+            </form>
+        </div>
+    </div>
+
+    <!--Sidebar-->
+    <button class="burger" onclick="toggleMenu()"></button>
+    <div class="menu">
+      <nav class="sidebar">
+        <a href="#Home" style="animation-delay: 0.2s">Dashboard<img src="assets/dashboard.png" class="dashboard"></a>
+        <a href="#Testimonial" style="animation-delay: 0.3s">Review<img src="assets/review.png" class="dashboard"></a>
+        <a href="#Produk" style="animation-delay: 0.4s">Services<img src="assets/services.png" class="dashboard"></a>
+        <a href="#Contact" style="animation-delay: 0.5s">Contact<img src="assets/contact.png" class="dashboard"></a>
+      </nav>
+    </div>
+
+    <div class="">
+        <!--Section Home-->
+        <div class="home-wrapper">
+            <section class="wrapper" id="Home">
+                <div class="kolom">
+                    <p class="deskripsi">Selamat Datang,</p>
+                    <h2 class="deksripsi-h2">Satu langkah lagi<br/>
+                        Untuk mendapatkan<br/> 
+                        Laptop impian!</h2>
+                    <p class="deksripsi-h3">Tersedia banyak pilihan laptop<br/>
+                        Yang pastinya up to date!<br/>
+                        Laptop bermasalah? Kami ganti yang baru!</p>
+                </div>
+            </section>
+        </div>
+        
+        <!--About Us-->
+        <div class="wrapper">
+            <section class="" id="About">
+                <img src="Assets/about.png" class="foto-about">
+                <div class="kolom">
+                    <p class="deskripsi-a">ABOUT US</p>
+                    <h2 class="deskripsi-a2"><span class="warna">Arena Laptop</span> telah berdiri semenjak 2016<br/> 
+                        dan masih memberikan pelayanan yang terbaik hingga saat ini!
+                </div>
+            </div>
+            </section>
+
+        <!--Section Produk-->
+        <div class="laptop-wrapper">
+        <section class="wrapper" id="Produk">
+            <div class="tengah">
+                <div class="">
+                    <h2 class="laptop">Top Laptop</h2>
+                    <p class="deskripsi-l">Laptop yang paling Laris!!</p>
+                </div>
+
+                <div class="laptop-list">
+                    <div class="kartu-laptop">
+                        <img src="Assets/zephyrus2.jpg">
+                        <p class="judul">ROG Zephyrus G14</p>
+                        <p class="spec">Spesifikasi:<br/>
+                            - AMD Ryzen 7 2.9GHz<br/>
+                            - NVIDIA® GeForce® GTX 1650 Ti 8GB<br/>
+                            - RAM 8GB DDR4<br/>
+                            - 512GB M.2 NVMe™ PCIe® 3.0 SSD</p>
+                        <p class="harga">Rp 11.570.000</p>
+                        <button id="login-btn" class="card-button">Pesan Sekarang</button>
+                    </div>
+                    <div class="kartu-laptop">
+                        <img src="Assets/predator.png">
+                        <p class="judul">Acer Predator PH317</p>
+                        <p class="spec">Spesifikasi:<br/>
+                            - Intel Core i7 9750H<br/>
+                            - NVIDIA® GeForce® GTX 1660 Ti 8GB<br/>
+                            - RAM 16GB DDR4<br/>
+                            - 512GB M.2 NVMe™ PCIe® 3.0 SSD</p>
+                        <p class="harga">Rp 10.897.000</p>
+                        <button id="login-btn" class="card-button">Pesan Sekarang</button>
+                    </div>
+                    <div class="kartu-laptop">
+                        <img src="Assets/victus.jpeg">
+                        <p class="judul">HP Victus 16 Gen 10</p>
+                        <p class="spec">Spesifikasi:<br/>
+                            - Intel Core i9 10600K<br/>
+                            - NVIDIA® GeForce® RTX 3080 12GB<br/>
+                            - RAM 16GB DDR4<br/>
+                            - 2TB M.2 NVMe™ PCIe® 3.0 SSD</p>
+                        <p class="harga">Rp 17.749.000</p>
+                        <button id="login-btn" class="card-button">Pesan Sekarang</button>
+                    </div>
+                    <div class="kartu-laptop">
+                        <img src="Assets/alienware.png">
+                        <p class="judul">Dell Alienware 17-35</p>
+                        <p class="spec">Spesifikasi:<br/>
+                            - Intel Core i7 10600K<br/>
+                            - NVIDIA® GeForce® RTX 4090 24GB<br/>
+                            - RAM 16GB DDR4<br/>
+                            - 2TB M.2 NVMe™ PCIe® 3.0 SSD</p>
+                        <p class="harga">Rp 25.499.000</p>
+                        <button id="login-btn" class="card-button">Pesan Sekarang</button>
+                    </div>
+                    <div class="kartu-laptop">
+                        <img src="Assets/Legion.png">
+                        <p class="judul">Lenovo Legion Y720</p>
+                        <p class="spec">Spesifikasi:<br/>
+                            - Intel Core i7 9600K<br/>
+                            - NVIDIA® GeForce® GTX 1660 Ti 8GB<br/>
+                            - RAM 16GB DDR4<br/>
+                            - 512GB M.2 NVMe™ PCIe® 3.0 SSD</p>
+                        <p class="harga">Rp 10.897.000</p>
+                        <button id="login-btn" class="card-button">Pesan Sekarang</button>
+                    </div>
+                    <div class="kartu-laptop">
+                        <img src="Assets/msi.png">
+                        <p class="judul">MSI Stealth 15M Pro</p>
+                        <p class="spec">Spesifikasi:<br/>
+                            - Intel Core i7 11600H<br/>
+                            - NVIDIA® GeForce® GTX 3060 Ti 12GB<br/>
+                            - RAM 16GB DDR4<br/>
+                            - 1TB M.2 NVMe™ PCIe® 3.0 SSD</p>
+                        <p class="harga">Rp 17.000.000</p>
+                        <button id="login-btn" class="card-button">Pesan Sekarang</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+        <!-- Testimoni -->
+        <div class="wrapper">
+            <section id="Testimonial">
+                <div class="tengah">
+                    <div class="kolom">
+                        <h2 class="testimoni">Testimonial</h2>
+                        <p class="deskripsi-t">Review dari pelanggan kami!</p>
+                    </div>
+                    
+                    <div class="review-cards">
+                        <div class="kartu-review">
+                          <div class="review-header">
+                            <h3 class="judul-review">Terbaik!</h3>
+                            <p class="review-rating">Rating: 4/5</p>
+                          </div>
+                          <textarea class="review-text" rows="4" readonly>Pelayanan yang sangat terbaik! Memberikan banyak opsi untuk laptop yang sangat lengkap dan terbaru!</textarea>
+                          <textarea class="nama-review" rows="1" readonly>Farid</textarea>
+                        </div>
+                        <div class="kartu-review">
+                          <div class="review-header">
+                            <h3 class="judul-review">Boleh laahh</h3>
+                            <p class="review-rating">Rating: 3/5</p>
+                          </div>
+                          <textarea class="review-text" rows="4" readonly>Opsi untuk laptopnya banyak banget, tapi harus beli langsung ke lokasi. Kalau pesan online adminnya slowrespon.</textarea>
+                          <textarea class="nama-review" rows="1" readonly>Yani</textarea>
+                        </div>
+                        <div class="kartu-review">
+                          <div class="review-header">
+                            <h3 class="judul-review">MANTAP</h3>
+                            <p class="review-rating">Rating: 4/5</p>
+                          </div>
+                          <textarea class="review-text" rows="4" readonly>Pelayanan ga pernah mengecewakan! Laptopnya Up to date! Bakal pesen disini lagi sih kyknya.. Sangat Recommended!</textarea>
+                          <textarea class="nama-review" rows="1" readonly>Farhan</textarea>
+                        </div>
+                      </div>
+                    <div class="review-card">
+                        <div class="header-review">
+                          <h3 class="review-judul">Berikan Testimoni Anda Kepada Kami</h3>
+                          <p class="review-rate">
+                            Berikan Rating:
+                            <select>
+                                <option value="Pilih">Pilih Angka</option>
+                                <option value="Tidak Baik">1</option>
+                                <option value="Kurang Baik">2</option>
+                                <option value="Baik">3</option>
+                                <option value="Cukup Baik">4</option>
+                                <option value="Sangat Baik">5</option>
+                            </select>
+                        </p>
+                        </div>
+                        <textarea class="review-text" rows="4" placeholder="Tuliskan Review anda kesini"></textarea>
+                        <button id="login-btn" class="testi-button">Kirim</button>
+                    </div>   
+            </div>
+        </div>
+    </div>
+
+        <!--Contact-->            
+    <div id="Contact">
+        <div class="wrapper">
+            <div class="footer">
+                <div class="footer-section">
+                    <h3>Lokasi</h3>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.2606654498313!2d100.39507267418124!3d-0.95796333535377!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2fd4b982fd776c89%3A0x4e9e1c8dcc9c55fb!2sUniversitas%20Putra%20Indonesia%20%22YPTK%22!5e0!3m2!1sen!2sid!4v1680674629445!5m2!1sen!2sid" width="400" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Jl. Marapalam No. 2 Padang, Sumatera Barat</p>
+                    <p>Kode Pos: 87654</p>
+                    <p>No HP: 081234567891</p>
+                    <p>No Telp: (0751)-123456</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
